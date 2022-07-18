@@ -1,0 +1,1 @@
+<h2 align="center">🖼 DND 7th HOT6 🖼</h2>
